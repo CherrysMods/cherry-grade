@@ -11,11 +11,14 @@ Grade control for Cherry's excavators in Dirt Town, with a menu you click on the
 1. Subscribe to one of Cherry's excavators on the Steam Workshop: CAT 325, 330, 335, 335 VA or 349/352
 2. Click **DOWNLOAD** above
 3. Right click the zip and pick **Extract All**
-4. In the game's settings, pick **borderless** or **windowed**
+4. Put the folder on your **Desktop**
+5. In the game's settings, pick **borderless** or **windowed**
+
+**Where does it go?** Anywhere you like. The Desktop is easiest to find. It does **not** go in the Dirt Town folder or the mods folder. Just keep the files in the `overlay` folder together.
 
 **Do this each time you play**
 
-1. Open the `overlay` folder
+1. Open the folder on your Desktop, then open `overlay`
 2. Double click **Start Cherry Grade**
 3. Start Dirt Town and get in the excavator
 4. Press **P**. The menu opens
