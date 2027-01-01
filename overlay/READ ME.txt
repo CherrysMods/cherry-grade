@@ -1,0 +1,38 @@
+CHERRY GRADE
+
+The on-screen grade menu for Cherry's excavators.
+
+START IT
+- Double click "Start Cherry Grade.bat" before or after you start Dirt Town
+- It shows at the top right while you sit in the excavator with the grade or its menu on
+- It closes by itself when the game closes
+- Can't see it? Set the game to borderless or windowed
+
+MOUSE
+- Open the menu and the pointer is yours: click - and +, hold to go faster
+- X, P or Esc shuts the menu and gives the mouse back to the game
+- Mouse gone while the menu is open? Close the menu and open it again
+
+THE PICTURE
+- Blue line: the grade you set. Brown: the ground. Yellow: your bucket
+- SIDE is along the slope, END is looking down it. It says how much there is to dig or fill where the bucket is
+
+DRAINS
+- Put the bucket edge on top of the ground, in the middle of where the drain goes, and face the way it runs
+- Click + on "Set level / aim here", then pick a V drain or a Flat drain on "Slope type"
+- Depth is how deep, Drain sides is how steep, Drain bottom is how wide, Slope ahead is the fall
+
+CONTROLS (all can be changed in Settings > Controls)
+- Hold grade: grade on and off (the game's own button)
+- P, or right stick button 16: open and close the menu
+- Shift + PageUp and PageDown, or right hat up and down: choose a line
+- [ and ] or left hat right and left: change it. With the menu shut this sets the depth
+- CAT 335 VA only, as its VA boom has those: right hat left and right chooses a line, Shift + [ and ] changes it
+
+IS IT SAFE
+- It is plain text, no .exe. Right click "Cherry Grade.ps1" and pick Edit to read it
+- It reads the game's log file and presses F13 to F17 in the game when you click. It does not go online
+- The only file it writes is its own "overlay log.txt"
+
+NO OVERLAY?
+- The grade still works. What you pick shows as a line at the top of the screen

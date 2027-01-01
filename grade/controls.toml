@@ -1,0 +1,24 @@
+# the grade menu, Trimble way: one button opens it, one pair goes up and down in it, one pair sets what is chosen. With the menu
+# shut the last pair sets the depth. F13 to F17 are what the overlay presses as it is clicked: no keyboard has them
+[[control]]
+name = "gc_menu"
+label = "GRADE: open / close menu"
+kind = "press"
+key = ["P", "F17"]
+stick = "right button 16"
+
+[[control]]
+name = "gc_row"
+label = "GRADE: choose in menu"
+kind = "axis"
+ends = ["down", "up"]
+key = ["Left Shift + PageUp / Left Shift + PageDown", "F13 / F14"]
+stick = "right hat up / right hat down"
+
+[[control]]
+name = "gc_step"
+label = "GRADE: set / depth"
+kind = "axis"
+ends = ["less", "more"]
+key = ["[ / ]", "F15 / F16"]
+stick = "left hat right / left hat left"
