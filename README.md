@@ -1,75 +1,63 @@
 # Cherry Grade
 
-Grade control for excavator mods in the Steam game Dirt Town, with an on-screen menu you can click.
+Grade control for Cherry's excavators in Dirt Town, with a menu you click on the screen.
 
-Made by Cherry, with help from Claude.
+## [>> DOWNLOAD <<](https://github.com/CherrysMods/cherry-grade/archive/refs/heads/main.zip)
 
-## How to install
+## Install
 
-You need Windows, Dirt Town on Steam, and one of Cherry's excavators from the Steam Workshop (CAT 325, 330, 335, 335 VA or 349/352), on its newest version.
+**Do this once**
 
-1. Subscribe to the excavator on the Workshop
-2. On this page press the green **Code** button, then **Download ZIP**
-3. Right click the zip and pick **Extract All**. It won't work from inside the zip
-4. Set the game to borderless or windowed, or the menu can't show on top
-5. Open the `overlay` folder and double click `Start Cherry Grade.bat`. If Windows shows a warning, press **More info**, then **Run anyway**
-6. Start Dirt Town and get in the excavator
-7. Press **P** to open the menu. Click **-** and **+** to set your grade, then **X** to close it
-8. Turn on the game's **Hold grade** button and dig
+1. Subscribe to one of Cherry's excavators on the Steam Workshop: CAT 325, 330, 335, 335 VA or 349/352
+2. Click **DOWNLOAD** above
+3. Right click the zip and pick **Extract All**
+4. In the game's settings, pick **borderless** or **windowed**
 
-Run the `.bat` each time you play. It closes by itself when the game does.
+**Do this each time you play**
 
-### Set a slope or a drain
+1. Open the `overlay` folder
+2. Double click **Start Cherry Grade**
+3. Start Dirt Town and get in the excavator
+4. Press **P**. The menu opens
 
-- Put the bucket edge on the ground where it starts, and face the cab the way it runs
-- Click **+** on **Set level / aim here**
-- Pick one on **Slope type**: falls, ramps, batters, V drains or flat drains
-- For a drain, set **Depth**, **Drain sides**, **Drain bottom** and **Slope ahead**
+Windows shows a warning? Press **More info**, then **Run anyway**. There is no .exe in here, and you can read every file.
 
-### Nothing shows up?
+## Use it
 
-- The menu only shows while you sit in the excavator
-- Close the game and start it again, so it loads the newest version of the mod
-- Look in Settings > Controls for **GRADE: open / close menu**, in case P is used for something else
-- No mouse while the menu is open? Close the menu and open it again
+1. Press **P** to open the menu
+2. Click **-** and **+** to set what you want
+3. Click **X** to close it
+4. Turn on the game's **Hold grade** button
+5. Dig. The bucket holds your grade
 
-## What it does
+## Dig a slope or a drain
 
-- Reads the bucket's own cutting edge, and learns where it is on buckets it doesn't know
-- Lifts the boom to keep the edge from going under the grade
-- Leaves your levers and hydraulic speed alone until the edge would go too deep
-- Follows the game's grade sticks, or a level, slope, V drain or flat-bottom drain you set from the seat
-- Auto tilt for tilt hitches and tiltrotators
-- Works with two-piece (VA) booms
+1. Put the bucket on the ground where it starts
+2. Face the cab the way it runs
+3. Press **P**, then click **+** on **Set level / aim here**
+4. Click **+** on **Slope type** until you see the one you want
+5. For a drain, set how deep with **Depth**
+6. Close the menu, turn on **Hold grade** and dig
 
-Fast, rough stick work can still dig a few centimetres under, and more when slewing hard into a slope.
+## Not working?
 
-## What's in here
+| Problem | Fix |
+| --- | --- |
+| No menu | Sit in the excavator, then press P |
+| Still no menu | Close the game and start it again |
+| Menu is behind the game | Set the game to borderless or windowed |
+| Mouse is gone | Close the menu and open it again |
+| P does something else | Change it in Settings > Controls > GRADE: open / close menu |
 
-- `overlay/` - the on-screen menu: a plain text PowerShell script, no .exe
-- `grade/cherry_grade.luau` - the grade itself and its menu
-- `grade/example_machine.luau` - how to join it to your own excavator
-- `grade/controls.toml` - the three controls to paste into your item file
+## Good to know
 
-There are no machine models, textures or sounds in here. Those are not part of this project.
-
-## Put it in your own mod
-
-- Paste `grade/controls.toml` into your item file. A machine can have 32 controls at most
-- Add two `[[value]]` rows, `tool` and `boom_hand`, and a `[[grade_hold]]` named `hold` with `edge = "pinned"`
-- Have the boom ram ask `boom_hand.value`
-- In your step script put the top of `example_machine.luau`, then all of `cherry_grade.luau`, then the `step` from the example
-- Change the pins, bodies, rams and buckets to your machine's
-- Keep the script under 64 KB
-
-## How the menu talks to the game
-
-- Mods can't draw on the screen, so the grade prints short lines to the game's log and the overlay reads them
-- `CGM` is the state, `CGR` the menu's lines, `CGV` the design and the bucket, `CGG` the ground
-- A click presses F13 to F17 in the game
+- Works with grade sticks, levels, slopes, V drains and flat drains
+- Auto tilt on machines with a tilt hitch or tiltrotator
+- Fast, rough stick work can still dig a few centimetres too deep, and more when slewing hard into a slope
 - It doesn't go online
 
-## Licence
+## For modders
 
-- MIT, see `LICENSE`. It covers the files in this project only, not any Dirt Town mod or model
-- Not made by or connected to the makers of Dirt Town, Caterpillar or Trimble
+Want it on your own excavator? See [MODDING.md](MODDING.md).
+
+Free and open source, MIT licence. It covers the files here only, not any Dirt Town mod or model. Made by Cherry, with help from Claude. Not connected to the makers of Dirt Town, Caterpillar or Trimble.
