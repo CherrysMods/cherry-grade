@@ -2,7 +2,7 @@
 
 Grade control for Cherry's excavators in Dirt Town, with a menu you click on the screen.
 
-## [>> DOWNLOAD <<](https://github.com/CherrysMods/cherry-grade/archive/refs/heads/main.zip)
+## [>> DOWNLOAD <<](https://github.com/CherrysMods/cherry-grade/releases/latest/download/Cherry-Grade.zip)
 
 ## Install
 
